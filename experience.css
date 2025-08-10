@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  gap: 40px; /* spacing between experience and contact */
+  padding: 20px;
+  background-color: #7bd1db; /* matching the blue background from image */
+  border-radius: 8px;
+}
+.experience-container {
+  background-color: #95e1e9; /* a lighter blue for the experience box */
+  padding: 50px;
+  margin: 250px auto;
+  font-size: 20px;
+  max-width: 900px;
+  justify-content: center;
+  align-items: center;
+  flex: 1; /* take available space */
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.contact-container {
+  background-color: #f0f0f0; /* light grey background for contrast */
+  padding: 30px;
+  margin: 30px;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  flex-basis: 300px; /* fixed width for contact box */
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}

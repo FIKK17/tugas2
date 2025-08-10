@@ -1,0 +1,50 @@
+body {
+    background: rgb(4, 207, 187);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(22, 184, 184);
+    padding: 10px ;
+}
+.navContainer i{
+    padding: 0 30px;
+}
+.user-icon {
+    font-size: 32px;
+    color: black; 
+    margin-right: 1150px; 
+}
+
+.navContainer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a:hover {
+  background-color: black;
+  color: aliceblue;
+  transition: 0.7s ease-in-out;
+  
+}
+
+.nav-links li {
+    margin-left: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}

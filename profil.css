@@ -1,0 +1,23 @@
+.profil-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 900px;
+    padding: 80px;
+    background-color: rgb(22, 184, 184);
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgb(0, 0, 0, 0.1);
+    font-size: 25px;
+    margin: 250px;
+
+}
+.profil-container img {
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+
+}
+.profil-container h2 {
+    font-size: 10px;
+    height: 10px;
+}

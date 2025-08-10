@@ -1,0 +1,45 @@
+.About-selection {
+  margin: 150px;
+  padding: 10px;
+  text-align: left;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 60px;
+}
+
+.About-container {
+  list-style: none;
+  background-color: rgb(4, 207, 187);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  flex box: 10px;
+}
+
+.About-container p {
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  display: flex;
+  align-self: center;
+  border-top-style: none;
+  list-style: 0;
+  padding-right: 100px;
+}
+
+.About-container h1{
+  font-size: larger;
+  padding: 0;
+  margin: 0px;
+}
+.About-container h2{
+  font-size: larger;
+  padding: 0;
+  margin: 0px;
+}
+.About-container img {
+ position: relative;
+ width: 300px;
+ height: 390px;
+ float: right;
+ display: flex;
+ border-radius: 100px;
+}

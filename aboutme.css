@@ -1,0 +1,11 @@
+.aboutme-container {
+    background-color:  rgb(22, 184, 184);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    position: relative;
+    margin: 30px;border-radius: 10px;
+    align-items: center;
+    height: auto;
+    margin: 50px;
+    padding: 30px;
+}

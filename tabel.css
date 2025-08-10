@@ -1,0 +1,25 @@
+.tabel-container {
+    width: 200%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: linear-gradient(135deg, #f8d7e3, #d6e6f2, #f7f6cf);
+    animation: gradientBG 15s ease infinite;
+    overflow: hidden;
+    border: 2px solid black;
+}
+.tabel-container td {
+    border-top: 1px solid black;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+     text-align: center;
+}
+.tabel-container th {
+    font-size: 15px;
+    background-color:  rgb(22, 184, 184);
+    color: rgb(0, 0, 0);
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+
+    
+}
